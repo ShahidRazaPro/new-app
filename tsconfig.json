@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/components/Footer.jsx", "app/components/HomeNavbar.jsx", "app/static/Contact.jsx", "app/data/courseData.js", "app/our-courses/[category]/[course]/page.jsx", "app/blogs/[id]/page.tsx", "app/[page]/page.tsx"  ],
   "exclude": ["node_modules"]
 }
